@@ -1,0 +1,573 @@
+/* ============================================
+   ESTILOS GENERALES
+   ============================================ */
+   .fidelizacion-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+  }
+  
+  .fidelizacion-title {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .fidelizacion-divider {
+    border: none;
+    border-top: 2px solid #ddd;
+    margin-bottom: 30px;
+  }
+  
+  /* ============================================
+     ESTADOS: LOADING, ERROR, ACTIVACIÓN
+     ============================================ */
+  .loading-container {
+    text-align: center;
+    padding: 50px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+  }
+  
+  .loading-icon {
+    font-size: 24px;
+    color: #1976d2;
+    margin-bottom: 20px;
+  }
+  
+  .loading-text {
+    font-size: 18px;
+    color: #666;
+  }
+  
+  .error-container {
+    text-align: center;
+    padding: 50px;
+    color: #d32f2f;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+  }
+  
+  .error-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .error-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .error-message {
+    font-size: 16px;
+  }
+  
+  .retry-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 14px;
+    background-color: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .retry-button:hover {
+    background-color: #1565c0;
+  }
+  
+  .activation-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .activation-icon {
+    font-size: 64px;
+    margin-bottom: 20px;
+  }
+  
+  .activation-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  .activation-description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+  
+  .activation-button {
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .activation-button:hover {
+    background-color: #1565c0;
+  }
+  
+  .activation-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+  }
+  
+  /* ============================================
+     TARJETA VIRTUAL - ENCABEZADO
+     ============================================ */
+  .card-header {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .card-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .card-badge {
+    width: 120px;
+    height: 75px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .card-info {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .card-title {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 5px;
+  }
+  
+  .card-member-since {
+    font-size: 13px;
+    color: #666;
+  }
+  
+  .card-status {
+    font-size: 12px;
+    margin-top: 5px;
+    font-weight: bold;
+  }
+  
+  .card-status-active {
+    color: #4caf50;
+  }
+  
+  .card-status-inactive {
+    color: #f44336;
+  }
+  
+  .card-right {
+    text-align: right;
+  }
+  
+  .card-points {
+    font-size: 48px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1;
+    margin-bottom: 5px;
+  }
+  
+  .card-points-icon {
+    font-size: 24px;
+    margin-left: 8px;
+  }
+  
+  .card-points-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+  
+  .card-user-name {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  /* ============================================
+     NAVEGACIÓN DE PESTAÑAS
+     ============================================ */
+  .tabs-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ddd;
+    flex-wrap: wrap;
+  }
+  
+  .tab {
+    padding: 12px 24px;
+    cursor: pointer;
+    font-weight: normal;
+    color: #666;
+    border-bottom: none;
+    transition: all 0.3s;
+    font-size: 15px;
+  }
+  
+  .tab-active {
+    font-weight: bold;
+    color: #1976d2;
+    border-bottom: 3px solid #1976d2;
+  }
+  
+  .tab:hover {
+    color: #1976d2;
+  }
+  
+  /* ============================================
+     CONTENEDORES DE CONTENIDO
+     ============================================ */
+  .content-card {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .section-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .nivel-actual {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-shadow: none;
+  }
+  
+  .nivel-actual-oro {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+  }
+  
+  .puntos-acumulados {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+  }
+  
+  /* ============================================
+     BARRA DE PROGRESO
+     ============================================ */
+  .progress-container {
+    margin-top: 20px;
+  }
+  
+  .progress-bar-wrapper {
+    width: 100%;
+    height: 24px;
+    background-color: #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .progress-bar-fill {
+    height: 100%;
+    transition: width 0.5s ease;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 10px;
+    font-weight: bold;
+    font-size: 12px;
+  }
+  
+  .progress-labels {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+  }
+  
+  /* ============================================
+     LISTA DE BENEFICIOS
+     ============================================ */
+  .beneficios-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .beneficio-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .beneficio-item:last-child {
+    border-bottom: none;
+  }
+  
+  .beneficio-icon {
+    color: #4caf50;
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  
+  .beneficio-text {
+    font-size: 15px;
+    color: #333;
+  }
+  
+  /* ============================================
+     TABLAS DE HISTORIAL
+     ============================================ */
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .historial-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .historial-table thead tr {
+    border-bottom: 2px solid #ddd;
+  }
+  
+  .historial-table th {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+  }
+  
+  .historial-table th.text-right {
+    text-align: right;
+  }
+  
+  .historial-table tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .historial-table td {
+    padding: 12px;
+    font-size: 14px;
+  }
+  
+  .historial-table td.text-right {
+    text-align: right;
+  }
+  
+  .puntos-positivos {
+    font-size: 16px;
+    font-weight: bold;
+    color: #4caf50;
+  }
+  
+  .puntos-negativos {
+    font-size: 16px;
+    font-weight: bold;
+    color: #f44336;
+  }
+  
+  .fecha-expiracion {
+    font-size: 13px;
+  }
+  
+  .fecha-expiracion-expirado {
+    color: #f44336;
+  }
+  
+  .fecha-expiracion-proximo {
+    color: #ff9800;
+  }
+  
+  .fecha-expiracion-normal {
+    color: #666;
+  }
+  
+  .estado-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+  
+  .estado-canjeado {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .estado-pendiente {
+    background-color: #fff3e0;
+    color: #ef6c00;
+  }
+  
+  .estado-cancelado {
+    background-color: #ffebee;
+    color: #c62828;
+  }
+  
+  .empty-message {
+    text-align: center;
+    color: #666;
+    padding: 30px;
+  }
+  
+  /* ============================================
+     SECCIÓN DE CANJEO
+     ============================================ */
+  .canjeo-container {
+    text-align: center;
+  }
+  
+  .canjeo-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  .canjeo-description {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+  }
+  
+  .canjeo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
+  
+  .canjeo-card {
+    padding: 20px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    transition: transform 0.3s, border-color 0.3s;
+    cursor: pointer;
+  }
+  
+  .canjeo-card:hover {
+    transform: translateY(-5px);
+    border-color: #1976d2;
+  }
+  
+  .canjeo-icon {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+  
+  .canjeo-card-title {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+  
+  .canjeo-card-description {
+    font-size: 14px;
+    color: #666;
+  }
+  
+  /* ============================================
+     RESPONSIVIDAD
+     ============================================ */
+  @media (max-width: 768px) {
+    .fidelizacion-container {
+      padding: 10px;
+    }
+  
+    .fidelizacion-title {
+      font-size: 24px;
+    }
+  
+    .card-header {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .card-right {
+      text-align: left;
+      width: 100%;
+    }
+  
+    .card-points {
+      font-size: 36px;
+    }
+  
+    .tabs-container {
+      overflow-x: auto;
+    }
+  
+    .tab {
+      white-space: nowrap;
+    }
+  
+    .historial-table {
+      font-size: 12px;
+    }
+  
+    .historial-table th,
+    .historial-table td {
+      padding: 8px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .card-badge {
+      width: 80px;
+      height: 50px;
+      font-size: 11px;
+    }
+  
+    .card-title {
+      font-size: 16px;
+    }
+  
+    .card-points {
+      font-size: 28px;
+    }
+  
+    .section-title {
+      font-size: 18px;
+    }
+  }

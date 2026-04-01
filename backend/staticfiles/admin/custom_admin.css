@@ -1,0 +1,539 @@
+/* ===================================
+   MANTA REAL ADMIN - DISEÑO MODERNO
+   =================================== */
+
+/* Variables de color del frontend */
+:root {
+    --primary-blue: #2563eb;
+    --dark-slate: #0f172a;
+    --light-slate: #f1f5f9;
+    --slate-700: #334155;
+    --slate-500: #64748b;
+    --slate-300: #cbd5e1;
+    --emerald: #10b981;
+    --amber: #f59e0b;
+    --white: #ffffff;
+}
+
+/* ===================================
+   RESET Y BASE
+   =================================== */
+* {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+    background: var(--light-slate) !important;
+    color: var(--slate-700) !important;
+    font-size: 14px;
+}
+
+/* ===================================
+   HEADER SUPERIOR
+   =================================== */
+#header {
+    background: var(--dark-slate) !important;
+    border-bottom: 3px solid var(--primary-blue);
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+#branding h1 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 0.05em;
+    color: var(--white) !important;
+}
+
+#branding h1 a:link,
+#branding h1 a:visited {
+    color: var(--white) !important;
+}
+
+#branding h1::before {
+    content: "✦ ";
+    color: var(--primary-blue);
+    font-size: 1.2rem;
+    margin-right: 0.5rem;
+}
+
+/* Usuario en header */
+#user-tools {
+    padding: 0.5rem 0;
+    font-size: 0.85rem;
+    color: var(--slate-300) !important;
+}
+
+#user-tools a {
+    color: var(--slate-300) !important;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+#user-tools a:hover {
+    background: rgba(37, 99, 235, 0.2);
+    color: white !important;
+}
+
+/* ===================================
+   BREADCRUMBS
+   =================================== */
+.breadcrumbs {
+    background: white !important;
+    border-radius: 12px;
+    padding: 1rem 1.5rem !important;
+    margin: 1.5rem 2rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.breadcrumbs a {
+    color: var(--primary-blue) !important;
+    font-weight: 600;
+}
+
+.breadcrumbs a:hover {
+    color: var(--slate-700) !important;
+}
+
+/* ===================================
+   CONTENEDOR PRINCIPAL
+   =================================== */
+#content {
+    padding: 2rem !important;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ===================================
+   MÓDULOS/TARJETAS DEL DASHBOARD
+   =================================== */
+.module {
+    background: white !important;
+    border: none !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08) !important;
+    margin-bottom: 2rem !important;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.module:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(37, 99, 235, 0.15) !important;
+}
+
+.module h2,
+.module caption {
+    background: linear-gradient(135deg, var(--dark-slate) 0%, var(--slate-700) 100%) !important;
+    color: white !important;
+    padding: 1.2rem 1.5rem !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border: none !important;
+}
+
+.module h2::before {
+    content: "▸ ";
+    color: var(--primary-blue);
+    margin-right: 0.5rem;
+}
+
+/* ===================================
+   TABLAS
+   =================================== */
+#result_list {
+    border: none !important;
+    border-radius: 0 0 16px 16px;
+    overflow: hidden;
+}
+
+#result_list thead th {
+    background: var(--light-slate) !important;
+    color: var(--slate-700) !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    padding: 1rem !important;
+    border: none !important;
+    border-bottom: 2px solid var(--slate-300) !important;
+}
+
+#result_list tbody tr {
+    background: white;
+    transition: all 0.2s ease;
+}
+
+#result_list tbody tr:hover {
+    background: #f8fafc !important;
+    transform: scale(1.01);
+}
+
+#result_list tbody td {
+    padding: 1rem !important;
+    border-bottom: 1px solid var(--light-slate) !important;
+    color: var(--slate-700);
+}
+
+/* Links en tablas */
+#result_list tbody a {
+    color: var(--primary-blue) !important;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+#result_list tbody a:hover {
+    color: var(--slate-700) !important;
+    text-decoration: underline;
+}
+
+/* ===================================
+   BOTONES
+   =================================== */
+.button,
+input[type="submit"],
+input[type="button"],
+.submit-row input,
+a.button {
+    background: var(--primary-blue) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 25px !important;
+    padding: 0.75rem 2rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.75rem !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+}
+
+.button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+.submit-row input:hover,
+a.button:hover {
+    background: var(--slate-700) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+}
+
+/* Botón secundario/cancelar */
+.button.cancel-link,
+a.deletelink {
+    background: transparent !important;
+    color: var(--slate-500) !important;
+    border: 2px solid var(--slate-300) !important;
+    box-shadow: none !important;
+}
+
+.button.cancel-link:hover,
+a.deletelink:hover {
+    background: var(--slate-100) !important;
+    color: var(--slate-700) !important;
+    border-color: var(--slate-700) !important;
+}
+
+/* Botón de eliminar */
+.deletelink-box a {
+    background: #ef4444 !important;
+}
+
+.deletelink-box a:hover {
+    background: #dc2626 !important;
+}
+
+/* ===================================
+   FORMULARIOS
+   =================================== */
+.form-row {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--light-slate);
+}
+
+.form-row label {
+    color: var(--slate-700) !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    border: 2px solid var(--slate-300) !important;
+    border-radius: 8px !important;
+    padding: 0.75rem 1rem !important;
+    font-size: 0.9rem;
+    color: var(--slate-700);
+    transition: all 0.3s ease;
+    background: white !important;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--primary-blue) !important;
+    outline: none !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* ===================================
+   FILTROS LATERALES
+   =================================== */
+#changelist-filter {
+    background: white !important;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    padding: 1.5rem;
+}
+
+#changelist-filter h2 {
+    background: var(--dark-slate) !important;
+    color: white !important;
+    padding: 1rem !important;
+    border-radius: 8px;
+    margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+#changelist-filter h3 {
+    color: var(--slate-700);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-top: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-blue);
+}
+
+#changelist-filter li {
+    padding: 0.5rem 0;
+}
+
+#changelist-filter a {
+    color: var(--slate-700) !important;
+    text-decoration: none;
+    transition: color 0.2s;
+    font-size: 0.85rem;
+}
+
+#changelist-filter a:hover,
+#changelist-filter li.selected a {
+    color: var(--primary-blue) !important;
+    font-weight: 600;
+}
+
+/* ===================================
+   ACCIONES
+   =================================== */
+.actions {
+    background: white !important;
+    border-radius: 12px !important;
+    padding: 1rem 1.5rem !important;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.actions select {
+    border-radius: 8px !important;
+    border: 2px solid var(--slate-300) !important;
+}
+
+.actions .button {
+    margin-left: 1rem;
+}
+
+/* ===================================
+   PAGINACIÓN
+   =================================== */
+.paginator {
+    color: var(--slate-700);
+    padding: 1.5rem 0;
+    font-size: 0.85rem;
+}
+
+.paginator a {
+    background: white;
+    color: var(--primary-blue) !important;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    margin: 0 0.25rem;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 2px solid var(--slate-300);
+}
+
+.paginator a:hover {
+    background: var(--primary-blue);
+    color: white !important;
+    border-color: var(--primary-blue);
+}
+
+/* ===================================
+   MENSAJES DEL SISTEMA
+   =================================== */
+.messagelist {
+    margin: 1.5rem 2rem;
+    padding: 0;
+}
+
+.messagelist li {
+    background: white;
+    border-left: 4px solid var(--primary-blue);
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    font-size: 0.9rem;
+}
+
+.messagelist .success {
+    border-left-color: var(--emerald);
+    background: #ecfdf5;
+}
+
+.messagelist .warning {
+    border-left-color: var(--amber);
+    background: #fffbeb;
+}
+
+.messagelist .error {
+    border-left-color: #ef4444;
+    background: #fef2f2;
+}
+
+/* ===================================
+   DASHBOARD - TARJETAS DE MODELOS
+   =================================== */
+.app-core .model-cliente a,
+.app-core .model-reserva a,
+.app-core .model-habitacion a {
+    display: block;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: var(--slate-700);
+    position: relative;
+    overflow: hidden;
+}
+
+.app-core .model-cliente a::before {
+    content: "👤";
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    font-size: 2rem;
+    opacity: 0.2;
+}
+
+.app-core .model-reserva a::before {
+    content: "📅";
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    font-size: 2rem;
+    opacity: 0.2;
+}
+
+.app-core .model-habitacion a::before {
+    content: "🛏️";
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    font-size: 2rem;
+    opacity: 0.2;
+}
+
+/* ===================================
+   BADGES/ETIQUETAS PERSONALIZADAS
+   =================================== */
+span[style*="background:#4caf50"],
+span[style*="background:#9e9e9e"] {
+    font-size: 0.7rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* ===================================
+   RESPONSIVE
+   =================================== */
+@media (max-width: 768px) {
+    #content {
+        padding: 1rem !important;
+    }
+    
+    .breadcrumbs {
+        margin: 1rem;
+    }
+    
+    .module {
+        border-radius: 12px !important;
+    }
+}
+
+/* ===================================
+   ANIMACIONES SUTILES
+   =================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.module {
+    animation: fadeIn 0.5s ease;
+}
+
+/* ===================================
+   SCROLLBAR PERSONALIZADO
+   =================================== */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light-slate);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--slate-300);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-blue);
+}

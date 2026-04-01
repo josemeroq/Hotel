@@ -1,0 +1,627 @@
+/* Pago.css - Actualizado */
+
+/* Container principal */
+.pago-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.pago-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Botón volver */
+.btn-volver {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: white;
+  border: none;
+  border-radius: 8px;
+  color: #667eea;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-volver:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Card principal */
+.pago-card {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+.pago-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pago-header .icon-header {
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+.pago-header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin: 10px 0;
+}
+
+.pago-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+.badge-continuacion {
+  display: inline-block;
+  background: linear-gradient(135deg, #17a2b8, #138496);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  box-shadow: 0 2px 8px rgba(23, 162, 184, 0.3);
+}
+
+/* Vista de éxito */
+.pago-success {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.pago-success h1 {
+  font-size: 36px;
+  color: #4caf50;
+  margin: 20px 0 10px;
+}
+
+.pago-success p {
+  color: #666;
+  font-size: 18px;
+}
+
+.texto-continuacion {
+  color: #17a2b8 !important;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Mensajes */
+.mensaje {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.mensaje-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.mensaje-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.mensaje-info {
+  background-color: #d1ecf1;
+  color: #0c5460;
+  border: 1px solid #bee5eb;
+}
+
+.mensaje-warning {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+/* Tarjeta de puntos ganados */
+.puntos-ganados-card {
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 16px rgba(255, 215, 0, 0.3);
+}
+
+.puntos-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 25px;
+}
+
+.puntos-header h2 {
+  font-size: 28px;
+  margin: 15px 0 5px;
+}
+
+.puntos-header p {
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+.puntos-info {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.punto-destacado {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.punto-destacado > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.valor-grande {
+  font-size: 48px;
+  font-weight: bold;
+  color: #FFD700;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.puntos-detalles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.detalle-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.detalle-item .label {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.detalle-item .valor {
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+
+.puntos-mensaje {
+  background: #e3f2fd;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid #2196F3;
+}
+
+.puntos-mensaje p {
+  margin: 0;
+  color: #1565C0;
+  font-size: 14px;
+}
+
+/* Comprobante resumen */
+.comprobante-resumen {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.comprobante-resumen h3 {
+  font-size: 22px;
+  color: #333;
+  margin: 0 0 20px 0;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: white;
+  border-radius: 8px;
+}
+
+.info-item.total {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.info-item .label {
+  color: #666;
+  font-weight: 500;
+}
+
+.info-item .value {
+  color: #333;
+  font-weight: bold;
+}
+
+.info-item.total .label,
+.info-item.total .value {
+  color: white;
+}
+
+/* Detalle de reservas */
+.detalle-reservas {
+  margin-bottom: 30px;
+}
+
+.detalle-reservas h3 {
+  font-size: 22px;
+  color: #333;
+  margin: 0 0 20px 0;
+}
+
+.reserva-item {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-left: 4px solid #667eea;
+}
+
+.reserva-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.reserva-numero {
+  font-size: 18px;
+  font-weight: bold;
+  color: #667eea;
+}
+
+.reserva-costo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+.reserva-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.reserva-info > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.info-label {
+  font-size: 13px;
+  color: #666;
+  font-weight: 500;
+}
+
+.info-value {
+  font-size: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Método de pago */
+.metodo-pago-seccion {
+  margin-bottom: 30px;
+}
+
+.metodo-pago-seccion h3 {
+  font-size: 22px;
+  color: #333;
+  margin: 0 0 15px 0;
+}
+
+.select-metodo {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #333;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.select-metodo:hover {
+  border-color: #667eea;
+}
+
+.select-metodo:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.select-metodo:disabled {
+  background: #f8f9fa;
+  cursor: not-allowed;
+}
+
+/* Formulario de tarjeta */
+.formulario-tarjeta-ficticia {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 2px solid #e9ecef;
+}
+
+.formulario-tarjeta-ficticia h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  color: #333;
+  margin: 0 0 15px 0;
+}
+
+.alerta-simulacion {
+  margin-bottom: 20px;
+}
+
+.input-tarjeta,
+.input-vencimiento,
+.input-cvc {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.input-tarjeta:focus,
+.input-vencimiento:focus,
+.input-cvc:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.tarjeta-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+}
+
+/* Total de pago */
+.total-pago {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.total-label {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.total-monto {
+  font-size: 36px;
+  font-weight: bold;
+}
+
+/* Botones */
+.btn-confirmar,
+.btn-descargar,
+.btn-ver-puntos,
+.btn-ver-reservas,
+.btn-inicio {
+  width: 100%;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  margin-bottom: 15px;
+}
+
+.btn-confirmar {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+}
+
+.btn-confirmar:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.4);
+}
+
+.btn-confirmar:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-descargar {
+  background: linear-gradient(135deg, #2196F3, #1976D2);
+  color: white;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+.btn-descargar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(33, 150, 243, 0.4);
+}
+
+.btn-ver-puntos {
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: white;
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+}
+
+.btn-ver-puntos:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255, 215, 0, 0.4);
+}
+
+.btn-ver-reservas {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.btn-ver-reservas:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+.btn-inicio {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-inicio:hover {
+  background: #5a6268;
+  transform: translateY(-2px);
+}
+
+.acciones-finales {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pago-container {
+    padding: 20px 15px;
+  }
+
+  .pago-card {
+    padding: 25px 20px;
+  }
+
+  .pago-header h1 {
+    font-size: 26px;
+  }
+
+  .puntos-ganados-card {
+    padding: 20px;
+  }
+
+  .valor-grande {
+    font-size: 36px;
+  }
+
+  .puntos-detalles {
+    grid-template-columns: 1fr;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .reserva-info {
+    grid-template-columns: 1fr;
+  }
+
+  .tarjeta-row {
+    grid-template-columns: 1fr;
+  }
+
+  .total-pago {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .total-monto {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pago-container {
+    padding: 15px 10px;
+  }
+
+  .pago-card {
+    padding: 20px 15px;
+    border-radius: 12px;
+  }
+
+  .pago-header h1 {
+    font-size: 22px;
+  }
+
+  .puntos-ganados-card {
+    padding: 15px;
+  }
+
+  .puntos-header h2 {
+    font-size: 24px;
+  }
+
+  .valor-grande {
+    font-size: 32px;
+  }
+
+  .btn-confirmar,
+  .btn-descargar,
+  .btn-ver-puntos,
+  .btn-ver-reservas,
+  .btn-inicio {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+}

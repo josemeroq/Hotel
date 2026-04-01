@@ -1,0 +1,72 @@
+{% extends "admin/change_list.html" %}
+
+{% block content_title %}
+    <h1>Reportes del Sistema</h1>
+{% endblock %}
+
+{% block object-tools %}
+    {% if show_generar_button %}
+    <div class="object-tools" style="margin-bottom: 20px;">
+        <ul style="display: flex; gap: 10px; list-style: none; padding: 0; margin: 0;">
+            <li>
+                <a href="{% url 'admin:core_reporte_generar' %}" 
+                   class="btn btn-success generar-reporte-btn"
+                   style="background-color: #38a169 !important; 
+                          border-color: #2f855a !important;
+                          color: white !important;
+                          padding: 10px 20px;
+                          border-radius: 6px;
+                          text-decoration: none;
+                          display: inline-flex;
+                          align-items: center;
+                          gap: 8px;
+                          font-weight: 600;
+                          font-size: 14px;
+                          transition: all 0.3s ease;
+                          border: 2px solid #2f855a;">
+                    <span style="font-size: 18px;">📊</span>
+                    Generar Nuevo Reporte
+                </a>
+            </li>
+            {{ block.super }}
+        </ul>
+    </div>
+    {% endif %}
+{% endblock %}
+
+{% block extrahead %}
+{{ block.super }}
+<style>
+    /* Estilos para el botón de generar reporte */
+    .generar-reporte-btn:hover {
+        background-color: #2f855a !important;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 12px rgba(56, 161, 105, 0.4) !important;
+    }
+    
+    .generar-reporte-btn:active {
+        transform: translateY(0);
+    }
+    
+    /* Ajustes para el contenedor */
+    .object-tools {
+        float: none !important;
+        overflow: visible !important;
+    }
+    
+    /* Asegurar que el botón sea visible */
+    .object-tools ul {
+        display: flex !important;
+        gap: 10px !important;
+        flex-wrap: wrap !important;
+    }
+    
+    /* Responsive */
+    @media (max-width: 768px) {
+        .generar-reporte-btn {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+</style>
+{% endblock %}

@@ -1,0 +1,691 @@
+/* =====================================================================================
+   CONTENEDOR PRINCIPAL
+   ===================================================================================== */
+   .recomendaciones-container {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #f8f9fa 0%, #e9ecef 100%);
+  }
+  
+  /* =====================================================================================
+     HEADER
+     ===================================================================================== */
+      
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .header-section h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+  }
+  
+  .header-actions {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  
+  .puntos-badge {
+    background: rgba(255, 255, 255, 0.95);
+    color: #667eea;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+  }
+  
+  .puntos-badge:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+  
+  .carrito-btn {
+    background: white;
+    color: #667eea;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .carrito-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    background: #f8f9fa;
+  }
+  
+  /* =====================================================================================
+     CONTENIDO PRINCIPAL
+     ===================================================================================== */
+  .main-content {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 30px;
+  }
+  
+  /* =====================================================================================
+     FORMULARIO
+     ===================================================================================== */
+  .formulario-section {
+    flex: 1;
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    height: fit-content;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+  }
+  
+  .formulario-section:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  }
+  
+  .formulario-section h2 {
+    margin-top: 0;
+    margin-bottom: 24px;
+    color: #333;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #667eea;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    border: 2px solid #e9ecef;
+    box-sizing: border-box;
+    font-size: 15px;
+    transition: all 0.3s ease;
+  }
+  
+  .form-group input:focus,
+  .form-group select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+  }
+  
+  .form-group input:hover,
+  .form-group select:hover {
+    border-color: #c5cae9;
+  }
+  
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+  
+  .form-checkbox {
+    margin-bottom: 16px;
+  }
+  
+  .form-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 12px 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+  
+  .form-checkbox label:hover {
+    background: #e9ecef;
+    border-color: #667eea;
+  }
+  
+  .form-checkbox input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: #667eea;
+  }
+  
+  .form-checkbox span {
+    font-weight: 600;
+    color: #495057;
+    font-size: 15px;
+  }
+  
+  /* =====================================================================================
+     CARRITO
+     ===================================================================================== */
+  .carrito-section {
+    width: 380px;
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    height: fit-content;
+    border: 1px solid #e9ecef;
+    max-height: 80vh;
+    overflow-y: auto;
+  }
+  
+  .carrito-section h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 22px;
+    font-weight: 700;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #667eea;
+  }
+  
+  .carrito-vacio {
+    color: #6c757d;
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+  }
+  
+  .carrito-item {
+    padding: 16px;
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    background: white;
+    transition: all 0.3s ease;
+  }
+  
+  .carrito-item:hover {
+    border-color: #667eea;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+  }
+  
+  .carrito-item.puntos-item {
+    border: 2px solid #FFD700;
+    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  }
+  
+  .carrito-item.puntos-item:hover {
+    border-color: #FFA500;
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.3);
+  }
+  
+  .carrito-item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    gap: 12px;
+  }
+  
+  .badge-puntos {
+    margin-left: 8px;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    color: #333;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 4px rgba(255, 165, 0, 0.3);
+  }
+  
+  .item-categoria {
+    margin: 6px 0;
+    font-size: 14px;
+    color: #6c757d;
+    font-weight: 500;
+  }
+  
+  .item-info {
+    margin: 4px 0;
+    font-size: 13px;
+    color: #495057;
+  }
+  
+  .item-precio {
+    margin: 8px 0 0 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #667eea;
+  }
+  
+  .item-precio.precio-puntos {
+    color: #FFA500;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .btn-eliminar {
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+  }
+  
+  .btn-eliminar:hover:not(:disabled) {
+    background: #c82333;
+    transform: scale(1.1);
+  }
+  
+  .btn-eliminar:disabled {
+    cursor: not-allowed;
+    opacity: 0.4;
+    background: #6c757d;
+  }
+  
+  .carrito-total {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 2px solid #e9ecef;
+  }
+  
+  .total-linea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 16px;
+    padding: 8px 0;
+  }
+  
+  .total-linea span {
+    color: #495057;
+    font-weight: 600;
+  }
+  
+  .total-linea strong {
+    font-size: 20px;
+    font-weight: 800;
+    color: #667eea;
+  }
+  
+  .puntos-total {
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .btn-procesar {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 17px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  }
+  
+  .btn-procesar:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+  }
+  
+  .btn-procesar:disabled {
+    background: #adb5bd;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+  
+  /* =====================================================================================
+     SECCIÓN DE HABITACIONES
+     ===================================================================================== */
+  .habitaciones-section {
+    margin-top: 30px;
+  }
+  
+  .habitaciones-section h2 {
+    margin-bottom: 24px;
+    color: #333;
+    font-size: 24px;
+    font-weight: 700;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #667eea;
+  }
+  
+  .mensaje-vacio,
+  .mensaje-cargando {
+    text-align: center;
+    color: #6c757d;
+    padding: 60px 40px;
+    background: white;
+    border-radius: 16px;
+    font-size: 16px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    border: 2px dashed #dee2e6;
+  }
+  
+  .mensaje-cargando {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    animation: pulse 1.5s infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+  
+  .habitaciones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+  }
+  
+  /* =====================================================================================
+     TARJETA DE HABITACIÓN
+     ===================================================================================== */
+  .habitacion-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+  }
+  
+  .habitacion-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.2);
+    border-color: #667eea;
+  }
+  
+  .habitacion-imagen {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .habitacion-card:hover .habitacion-imagen {
+    transform: scale(1.05);
+  }
+  
+  .habitacion-placeholder {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    transition: all 0.3s ease;
+  }
+  
+  .habitacion-card:hover .habitacion-placeholder {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  }
+  
+  .habitacion-content {
+    padding: 24px;
+  }
+  
+  .habitacion-content h3 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: #333;
+    font-weight: 700;
+  }
+  
+  .habitacion-categoria {
+    margin: 0 0 16px 0;
+    color: #6c757d;
+    font-size: 15px;
+    font-weight: 500;
+  }
+  
+  .habitacion-info {
+    font-size: 14px;
+    color: #495057;
+    margin-bottom: 16px;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #667eea;
+  }
+  
+  .habitacion-info p {
+    margin: 6px 0;
+    font-weight: 500;
+  }
+  
+  .habitacion-puntos {
+    color: #FFA500 !important;
+    font-weight: 800 !important;
+    font-size: 15px !important;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .habitacion-acciones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+  }
+  
+  .precio-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 12px 16px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .precio {
+    font-size: 28px;
+    font-weight: 800;
+    color: #667eea;
+  }
+  
+  .precio-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6c757d;
+  }
+  
+  .btn-agregar,
+  .btn-puntos {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .btn-agregar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    align-self: flex-end;
+  }
+  
+  .btn-agregar:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+  }
+  
+  .btn-puntos {
+    width: 100%;
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    color: #333;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .btn-puntos:hover:not(:disabled) {
+    background: linear-gradient(135deg, #FFA500 0%, #FF8C00 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 165, 0, 0.3);
+  }
+  
+  .btn-agregar:disabled,
+  .btn-puntos:disabled {
+    background: #dee2e6;
+    color: #6c757d;
+    cursor: not-allowed;
+    opacity: 0.6;
+    transform: none;
+    box-shadow: none;
+  }
+  
+  /* =====================================================================================
+     RESPONSIVE DESIGN
+     ===================================================================================== */
+  @media (max-width: 1024px) {
+    .habitaciones-grid {
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .header-section {
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px;
+    }
+  
+    .header-section h1 {
+      font-size: 24px;
+    }
+  
+    .main-content {
+      flex-direction: column;
+    }
+  
+    .carrito-section {
+      width: 100%;
+      max-height: none;
+    }
+  
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+  
+    .habitaciones-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .precio-container {
+      flex-direction: column;
+      gap: 4px;
+      align-items: flex-start;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .recomendaciones-container {
+      padding: 12px;
+    }
+  
+    .header-section {
+      padding: 16px;
+      border-radius: 12px;
+    }
+  
+    .formulario-section,
+    .carrito-section {
+      padding: 20px;
+      border-radius: 12px;
+    }
+  
+    .habitacion-card {
+      border-radius: 12px;
+    }
+  
+    .habitacion-content {
+      padding: 16px;
+    }
+  
+    .btn-agregar,
+    .btn-puntos {
+      padding: 10px 20px;
+      font-size: 14px;
+    }
+  }
+  
+  /* =====================================================================================
+     SCROLLBAR PERSONALIZADO
+     ===================================================================================== */
+  .carrito-section::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .carrito-section::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  
+  .carrito-section::-webkit-scrollbar-thumb {
+    background: #667eea;
+    border-radius: 10px;
+  }
+  
+  .carrito-section::-webkit-scrollbar-thumb:hover {
+    background: #5568d3;
+  }

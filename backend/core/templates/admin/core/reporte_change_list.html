@@ -1,0 +1,36 @@
+{% extends "admin/change_list.html" %}
+{% load static %}
+
+{% block object-tools-items %}
+    {{ block.super }}
+    
+    <!-- Botón para generar nuevo reporte -->
+    <li>
+        <a href="{% url 'admin:core_reporte_generar' %}" 
+           class="addlink"
+           style="background:#38a169 !important;
+                  background-color:#38a169 !important;
+                  border-color:#38a169 !important;
+                  padding:10px 20px;
+                  font-weight:600;">
+            📊 Generar Nuevo Reporte
+        </a>
+    </li>
+{% endblock %}
+
+{% block extrahead %}
+{{ block.super }}
+<style>
+    /* Mejorar el botón de generar reporte */
+    .addlink[href*="generar-reporte"] {
+        background: #38a169 !important;
+        border: 2px solid #2f855a !important;
+    }
+    
+    .addlink[href*="generar-reporte"]:hover {
+        background: #2f855a !important;
+        transform: translateY(-2px);
+        box-shadow: 0 4px 8px rgba(56, 161, 105, 0.3);
+    }
+</style>
+{% endblock %}

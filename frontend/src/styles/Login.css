@@ -1,0 +1,115 @@
+/* Fondo general */
+body {
+  font-family: var(--font-family-base);
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-background-light);
+}
+
+/* Centrado de página */
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor principal */
+.auth-container {
+  display: flex;
+  width: 85%;
+  max-width: 900px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* Caja del formulario */
+.auth-box {
+  flex: 0 0 40%;
+  background-color: var(--color-primary);
+  padding: 60px 50px;
+  color: var(--color-text-light);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Logo del login */
+.auth-box::before {
+  content: '';
+  display: block;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  margin: 0 auto 30px;
+  background-image: url('../assets/logo.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Título */
+.auth-title {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+
+/* Labels */
+.form-label {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+  color: var(--color-text-light);
+  font-weight: bold;
+}
+
+/* Inputs */
+.auth-box input {
+  width: 100%;
+  padding: 5px 0;
+  border: none;
+  border-bottom: 1px solid var(--color-text-light);
+  background: transparent;
+  color: var(--color-text-light);
+  outline: none;
+}
+
+.auth-box input:focus {
+  border-bottom-color: var(--color-secondary);
+  border-width: 2px;
+}
+
+/* Botón */
+.auth-button {
+  background-color: var(--color-button-bg);
+  color: var(--color-button-text);
+  padding: 15px;
+  border: none;
+  margin-top: 40px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-button:hover {
+  background-color: #a38d7c;
+}
+
+/* Imagen del lado derecho */
+.auth-image-side {
+  flex: 0 0 60%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .auth-container {
+    flex-direction: column;
+    width: 95%;
+    border-radius: 10px;
+  }
+}

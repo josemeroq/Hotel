@@ -1,0 +1,37 @@
+1. Crear entorno virtual en caso de que el archivo venv no este en el codigo, la ruta en el cmd
+debe estar en ej. :\tesis\A.W-Hotelera> 
+python -m venv venv   
+
+INSTALA LIBRERIAS NECESARIAS PARA EL BACKEND
+pip install django djangorestframework django-cors-headers djangorestframework-simplejwt
+
+ACTIVAR ENTORNO VIRTUAL
+ venv\Scripts\activate       
+
+2. Para actualizar el backend primero se borran archivos en la carpeta core - migrations y se borran
+pycache y 0001_initial.py o similar, pero siempre dejando _init_.py 
+BORRAR TAMBIEN LA DB EN EL POSTGRES Y CREARLA DE NUEVO
+
+Al hacer eso se pone este comando en la terminal pero con ruta del backend 
+
+(por si sale un error que no encuentra la liberia psycopg2 para la db instala : pip install psycopg2-binary)
+ python manage.py makemigrations
+
+ python manage.py migrate   
+
+iniciar el backend
+
+python manage.py runserver
+
+
+3. para iniciar el frontend
+npm run dev
+
+
+CREAR SUPERUSUARIO PANEL ADMIN 
+python manage.py createsuperuser
+
+CREDENCIALES 
+username: admin
+email address: admin@hotel.com
+password:12345
